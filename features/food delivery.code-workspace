@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		}
+	],
+	"extensions": {
+		"recommendations": [
+			"techer.open-in-browser"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Open Extent report in Chrome",
+				"type": "process",
+				"command": "powershell.exe",
+				"args": [
+					"-NoProfile",
+					"-Command",
+					"$report = Join-Path '${workspaceFolder}' 'features\\reports\\extent-report.html'; if (-not (Test-Path $report)) { throw 'Report not found. Run npm test first.' }; $chrome = @(\"$env:ProgramFiles\\Google\\Chrome\\Application\\chrome.exe\", \"${env:ProgramFiles(x86)}\\Google\\Chrome\\Application\\chrome.exe\", \"$env:LOCALAPPDATA\\Google\\Chrome\\Application\\chrome.exe\") | Where-Object { Test-Path $_ } | Select-Object -First 1; if (-not $chrome) { throw 'Google Chrome was not found in its standard installation locations.' }; Start-Process -FilePath $chrome -ArgumentList $report"
+				],
+				"problemMatcher": []
+			}
+		]
+	}
+}
