@@ -1,0 +1,20 @@
+{
+  "name": "food-delivery-bdd",
+  "private": true,
+  "scripts": {
+    "test": "node test/run-tests.js",
+    "test:headed": "set HEADLESS=false&& node test/run-tests.js",
+    "docs:app": "node reporting/create-app-js-explanation.js",
+    "docs:index": "node reporting/create-index-explanation.js",
+    "docs:node-modules": "node reporting/create-node-modules-explanation.js",
+    "docs:steps": "node reporting/create-steps-explanation.js",
+    "docs:world": "node reporting/create-world-explanation.js",
+    "docs:runner": "node reporting/create-runner-explanation.js",
+    "docs:cucumber": "node reporting/create-cucumber-config-explanation.js",
+    "docs:packages": "node reporting/create-package-files-explanation.js"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.4.0",
+    "@playwright/test": "^1.57.0"
+  }
+}
