@@ -1,0 +1,1434 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "cart-and-pricing;adding-from-a-second-restaurant-asks-to-replace-the-cart",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Adding from a second restaurant asks to replace the cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 519682899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 551816100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "I add 1 \"Paneer rice bowl\" from \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95011800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "I add 1 \"Sprout salad\" from \"Green Bowl\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 195100399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I see the alert \"Replace it?\"",
+            "match": {
+              "location": "step-definitions\\steps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24751500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 111590700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC04",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;total-includes-the-delivery-fee",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Total includes the delivery fee",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 267917899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 168794899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I add 2 \"Paneer rice bowl\" from \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 138711699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I open the cart",
+            "match": {
+              "location": "step-definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49385399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the total is \"₹540\"",
+            "match": {
+              "location": "step-definitions\\steps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8486300
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 149695200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC05",
+            "line": 12
+          },
+          {
+            "name": "@smoke",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;coupon-discount-is-capped-at-100-rupees",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "Coupon discount is capped at 100 rupees",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 265492099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 161676499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I add 4 \"Paneer rice bowl\" from \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 195924899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "I open the cart",
+            "match": {
+              "location": "step-definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58011000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I apply the coupon \"SAVE20\"",
+            "match": {
+              "location": "step-definitions\\steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 57117100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "the total is \"₹940\"",
+            "match": {
+              "location": "step-definitions\\steps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6568500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 199931899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC06",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;minimum-order-rule",
+        "keyword": "Scenario Outline",
+        "line": 33,
+        "name": "Minimum order rule",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 268010000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 144540600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I add 1 \"Sprout salad\" from \"Green Bowl\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 94436299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I open the cart",
+            "match": {
+              "location": "step-definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52144900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "payment is allowed",
+            "match": {
+              "location": "step-definitions\\steps.js:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6110800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 106040199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC07",
+            "line": 25
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;minimum-order-rule",
+        "keyword": "Scenario Outline",
+        "line": 34,
+        "name": "Minimum order rule",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 392247600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 151079799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I add 1 \"Butter naan\" from \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 89255400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "I open the cart",
+            "match": {
+              "location": "step-definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51469000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "payment is blocked",
+            "match": {
+              "location": "step-definitions\\steps.js:88"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12289800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 199881499
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC07",
+            "line": 25
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;unknown-coupon-is-refused",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "Unknown coupon is refused",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 271352300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 159198200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 38,
+            "name": "I add 1 \"Paneer rice bowl\" from \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 90562399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I open the cart",
+            "match": {
+              "location": "step-definitions\\steps.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48421399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 40,
+            "name": "I apply the coupon \"FAKE50\"",
+            "match": {
+              "location": "step-definitions\\steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48315699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "I see the coupon message \"That coupon is not valid.\"",
+            "match": {
+              "location": "step-definitions\\steps.js:93"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7146200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "the total is \"₹290\"",
+            "match": {
+              "location": "step-definitions\\steps.js:80"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4991200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 135197100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC08",
+            "line": 36
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "cart-and-pricing;sold-out-item-cannot-be-added",
+        "keyword": "Scenario",
+        "line": 45,
+        "name": "Sold out item cannot be added",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 268362100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 157690399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 46,
+            "name": "I open the restaurant \"Spice Route\"",
+            "match": {
+              "location": "step-definitions\\steps.js:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38535299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 47,
+            "name": "the dish \"Veg biryani\" is sold out",
+            "match": {
+              "location": "step-definitions\\steps.js:97"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12540899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144065500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC14",
+            "line": 44
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "cart-and-pricing",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Cart and pricing",
+    "tags": [],
+    "uri": "features\\cart_and_pricing.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;successful-payment-places-an-order",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Successful payment places an order",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 280100300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 142106899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247612100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I pay",
+            "match": {
+              "location": "step-definitions\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 40155099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the order status is \"Placed\"",
+            "match": {
+              "location": "step-definitions\\steps.js:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6990499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the order number is 1",
+            "match": {
+              "location": "step-definitions\\steps.js:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3571399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 129712099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC09",
+            "line": 7
+          },
+          {
+            "name": "@smoke",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;failed-payment-places-no-order",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Failed payment places no order",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 293109099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140371999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 251181400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I make the payment fail",
+            "match": {
+              "location": "step-definitions\\steps.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 126565699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I pay",
+            "match": {
+              "location": "step-definitions\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 38291900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I see the alert \"No order was placed\"",
+            "match": {
+              "location": "step-definitions\\steps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13511500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 106783899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC10",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;tapping-pay-twice-creates-one-order",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Tapping pay twice creates one order",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 267712400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 163714400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 235080300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I tap pay twice",
+            "match": {
+              "location": "step-definitions\\steps.js:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48292499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "the order status is \"Placed\"",
+            "match": {
+              "location": "step-definitions\\steps.js:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7414499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "the order number is 1",
+            "match": {
+              "location": "step-definitions\\steps.js:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4164099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 145057700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC11",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;customer-sees-each-status-in-order",
+        "keyword": "Scenario",
+        "line": 26,
+        "name": "Customer sees each status in order",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 236425500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 168491399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 241807399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I pay",
+            "match": {
+              "location": "step-definitions\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44891999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "the order moves through \"Placed, Accepted, Preparing, Picked up, Delivered\"",
+            "match": {
+              "location": "step-definitions\\steps.js:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 207075000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116728399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC12",
+            "line": 25
+          },
+          {
+            "name": "@smoke",
+            "line": 25
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;cancellation-is-refused-once-preparation-starts",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "Cancellation is refused once preparation starts",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 271039199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 146344999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 261877700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I pay",
+            "match": {
+              "location": "step-definitions\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36183799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "the order reaches \"Preparing\"",
+            "match": {
+              "location": "step-definitions\\steps.js:57"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 137279199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "cancellation is not possible",
+            "match": {
+              "location": "step-definitions\\steps.js:117"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10160099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 217529200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC13",
+            "line": 30
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "payment,-tracking-and-cancellation;order-can-be-cancelled-before-preparation",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "Order can be cancelled before preparation",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 251269700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 151981899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I have a cart ready for payment",
+            "match": {
+              "location": "step-definitions\\steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 244199800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 38,
+            "name": "I pay",
+            "match": {
+              "location": "step-definitions\\steps.js:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37763299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I cancel the order",
+            "match": {
+              "location": "step-definitions\\steps.js:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41951799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "the order status is \"Cancelled\"",
+            "match": {
+              "location": "step-definitions\\steps.js:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6895599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116962500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC13",
+            "line": 36
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "payment,-tracking-and-cancellation",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Payment, tracking and cancellation",
+    "tags": [],
+    "uri": "features\\payment_and_tracking.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "sign-in-and-restaurant-search;sign-in-with-a-valid-otp",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Sign in with a valid OTP",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 250590100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I am on the sign in screen",
+            "match": {
+              "location": "step-definitions\\steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46956000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I sign in with OTP \"1234\"",
+            "match": {
+              "location": "step-definitions\\steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 97521099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I see the restaurant list",
+            "match": {
+              "location": "step-definitions\\steps.js:68"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5226800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 126414700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC01",
+            "line": 3
+          },
+          {
+            "name": "@smoke",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "sign-in-and-restaurant-search;wrong-otp-is-refused",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Wrong OTP is refused",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 271422399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 11,
+            "name": "I am on the sign in screen",
+            "match": {
+              "location": "step-definitions\\steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49736399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I sign in with OTP \"0000\"",
+            "match": {
+              "location": "step-definitions\\steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95495899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I see the alert \"That OTP is wrong or expired\"",
+            "match": {
+              "location": "step-definitions\\steps.js:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5852100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 131603300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC02",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "sign-in-and-restaurant-search;restaurant-outside-the-delivery-area-cannot-be-ordered-from",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Restaurant outside the delivery area cannot be ordered from",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 274522300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "I am signed in",
+            "match": {
+              "location": "step-definitions\\steps.js:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154164099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "the restaurant \"Lakeside Grill\" cannot be opened",
+            "match": {
+              "location": "step-definitions\\steps.js:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5615699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 136382399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@TC03",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "sign-in-and-restaurant-search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Sign in and restaurant search",
+    "tags": [],
+    "uri": "features\\sign_in_and_search.feature"
+  }
+]
